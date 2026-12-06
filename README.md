@@ -29,13 +29,6 @@ Software Engineer focused on **Angular & .NET**, building scalable and maintaina
 
 **Angular · TypeScript · RxJS · .NET · C# · ASP.NET Core · REST APIs · SQL · Git · Docker**
 
-### 📊 GitHub
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=omarkhaled192&show_icons=true&hide_border=true&count_private=true" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=omarkhaled192&layout=compact&hide_border=true" height="160" />
-</p>
-
 ### 🌐 Connect
 
 <p>
